@@ -1,0 +1,3 @@
+/system/lib/libcamera.so
+/system/lib/libsec-ril.so
+/system/vendor/lib/libGLES_mali.so
